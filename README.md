@@ -25,7 +25,13 @@
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
+
+| Project | Shows | Tools |
+|---|---|---|
+| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | PostgreSQL · SQL · Power BI · DAX |
+| 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · PostgreSQL · Power BI |
+| 🛒 [Marketing analytics](https://github.com/mhmmdhaghjoo/marketing-analytics) | Customer segments, next-season value and campaign targeting on public retail and bank data | Python · statsmodels · scikit-learn |
 
 ### 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard)
 
@@ -42,15 +48,40 @@ A management report for a fictional nitrogen-fertilizer plant, built on two year
   <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/plant-operations-dashboard/main/docs/img/overview.jpg" alt="Plant overview page of the dashboard" width="100%">
 </a>
 
+### 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics)
+
+A fictional manufacturer with about 800 employees. 24 monthly HR exports in two formats are cleaned in Python,
+loaded to PostgreSQL and checked: headcount must equal last month plus hires minus leavers, every month.
+
+| | |
+|---|---|
+| 🎯 **Questions it answers** | Who leaves, and when? Where is absence highest? Is there a gender pay gap? Who might resign next? |
+| 🧪 **Analysis** | A resignation-risk model tested on a later date than it was trained on, with a fairness check by gender and age; raw and adjusted pay gap |
+| 📊 **Report** | Power BI on the database: five pages, 24 DAX measures |
+
+<a href="https://github.com/mhmmdhaghjoo/people-analytics">
+  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/people-analytics/main/reports/powerbi/1_overview.jpg" alt="Workforce overview page of the people analytics report" width="100%">
+</a>
+
+### 🛒 [Marketing analytics](https://github.com/mhmmdhaghjoo/marketing-analytics)
+
+Three questions a marketing team asks, answered in Python on two public data sets (UCI Online Retail II and
+Bank Marketing): which customers carry the business, who will buy next season, and whom to call in a campaign.
+Every model is compared with a simple rule and tested on later data.
+
+<a href="https://github.com/mhmmdhaghjoo/marketing-analytics">
+  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/marketing-analytics/main/reports/figures/segments.png" alt="Customer segments chart from the marketing analytics project" width="100%">
+</a>
+
 ---
 
 ## 🧰 Toolbox
 
 | Area | Tools |
 |---|---|
-| 🗄️ **Databases & SQL** | PostgreSQL, SQL reporting, data modelling |
-| 📊 **BI & reporting** | Power BI, DAX, Excel |
-| 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn |
+| 🗄️ **Databases & SQL** | PostgreSQL, SQL reporting, star schemas, data-quality checks |
+| 📊 **BI & reporting** | Power BI, DAX, Excel with Power Query |
+| 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn, psycopg, SQLAlchemy, pytest |
 
 ## 🌍 Languages
 
