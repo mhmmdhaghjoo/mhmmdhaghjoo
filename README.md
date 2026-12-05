@@ -13,9 +13,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-13315c?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/DAX-0b1f3a?style=for-the-badge" alt="DAX">
+  <img src="https://img.shields.io/badge/Power%20Query-0b1f3a?style=for-the-badge" alt="Power Query">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
 </p>
 
@@ -23,10 +25,10 @@
 
 ## 🙋 About me
 
+- 🏭 **5 years as an information systems specialist** at a fertilizer and chemicals plant. I ran the PostgreSQL databases behind 7 operational areas and built the SQL reports and Power BI dashboards that the managers of 4 departments and senior management used.
+- 🗄️ **6 years part-time as an IT specialist** before that, mostly database administration
 - 🎓 **M.Sc. International Information Systems** at FAU Erlangen-Nürnberg (in progress)
 - 🎓 **B.Sc. Computer Engineering, Software**, Islamic Azad University, Central Tehran Branch
-- 🏭 **5 years as an information systems specialist** in the petrochemical industry. I ran PostgreSQL databases for production, maintenance and inventory data and wrote the SQL reports the departments used.
-- 🗄️ **6 years part-time as an IT specialist**, mostly database administration
 - 🔍 Looking for a **working-student position in data analytics or BI** in Bavaria
 
 ---
@@ -90,7 +92,7 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 
 | Area | Tools |
 |---|---|
-| 🗄️ **Databases & SQL** | PostgreSQL, SQL reporting, star schemas, data-quality checks |
+| 🗄️ **SQL** | reporting queries, star schemas, data-quality checks |
 | 📊 **BI & reporting** | Power BI, DAX, Excel with Power Query |
 | 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn, psycopg, SQLAlchemy, pytest |
 
