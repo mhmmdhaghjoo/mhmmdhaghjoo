@@ -31,7 +31,7 @@
 |---|---|---|
 | 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | PostgreSQL · SQL · Power BI · DAX |
 | 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · PostgreSQL · Power BI |
-| 🛒 [Marketing analytics](https://github.com/mhmmdhaghjoo/marketing-analytics) | Customer segments, next-season value and campaign targeting on public retail and bank data | Python · statsmodels · scikit-learn |
+| 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | A yearly sales review on public invoice data: KPIs, price-volume-mix, ABC/XYZ, customer segments, forecast and plan vs actual | Python · pandas · seaborn · statsmodels |
 
 ### 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard)
 
@@ -63,14 +63,19 @@ loaded to PostgreSQL and checked: headcount must equal last month plus hires min
   <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/people-analytics/main/reports/powerbi/1_overview.jpg" alt="Workforce overview page of the people analytics report" width="100%">
 </a>
 
-### 🛒 [Marketing analytics](https://github.com/mhmmdhaghjoo/marketing-analytics)
+### 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics)
 
-Three questions a marketing team asks, answered in Python on two public data sets (UCI Online Retail II and
-Bank Marketing): which customers carry the business, who will buy next season, and whom to call in a campaign.
-Every model is compared with a simple rule and tested on later data.
+The yearly sales review of an online wholesaler, in Python on two years of public invoice data (UCI Online Retail II,
+about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge shows new products carried the year.
 
-<a href="https://github.com/mhmmdhaghjoo/marketing-analytics">
-  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/marketing-analytics/main/reports/figures/segments.png" alt="Customer segments chart from the marketing analytics project" width="100%">
+| | |
+|---|---|
+| 🎯 **Questions it answers** | Did we grow, and why? Which products make the money? Who will buy next season? How good was the plan? |
+| 🔍 **Checks** | A rise in cancellations turned out to be one order entered and cancelled within 16 minutes |
+| 📈 **Forecast** | Three methods tested on a half-year they had not seen; the simplest one won |
+
+<a href="https://github.com/mhmmdhaghjoo/sales-analytics">
+  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/sales-analytics/main/reports/figures/revenue_bridge.png" alt="Net sales bridge from the sales analytics project" width="100%">
 </a>
 
 ---
