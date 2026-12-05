@@ -3,7 +3,13 @@
 <p align="center">
   <b>Data analytics & business intelligence</b><br>
   SQL · Power BI · Python<br>
-  📍 Bavaria, Germany
+  📍 Nürnberg, Bavaria, Germany
+</p>
+
+<p align="center">
+  <a href="https://mhmmdhaghjoo.github.io"><img src="https://img.shields.io/badge/Portfolio-0b1f3a?style=for-the-badge&logo=githubpages&logoColor=5ec8e5" alt="Portfolio site"></a>
+  <a href="https://www.linkedin.com/in/mhmmdhaghjoo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mhmmdhaghjoo@gmail.com"><img src="https://img.shields.io/badge/Email-13315c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -27,11 +33,11 @@
 
 ## 🚀 Featured projects
 
-| Project | Shows | Tools |
-|---|---|---|
-| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | PostgreSQL · SQL · Power BI · DAX |
-| 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · PostgreSQL · Power BI |
-| 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | A yearly sales review on public invoice data: KPIs, price-volume-mix, ABC/XYZ, customer segments, forecast and plan vs actual | Python · pandas · seaborn · statsmodels |
+| Project | Shows | Tools | Case study |
+|---|---|---|---|
+| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | PostgreSQL · SQL · Power BI · DAX | [Read](https://mhmmdhaghjoo.github.io/plant-operations/) |
+| 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · PostgreSQL · Power BI | [Read](https://mhmmdhaghjoo.github.io/people-analytics/) |
+| 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | A yearly sales review on public invoice data: KPIs, price-volume-mix, ABC/XYZ, customer segments, forecast and plan vs actual | Python · pandas · seaborn · statsmodels | [Read](https://mhmmdhaghjoo.github.io/sales-analytics/) |
 
 ### 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard)
 
