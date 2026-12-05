@@ -29,6 +29,7 @@
 - 🏭 **5 years as an information systems specialist** at a fertilizer and chemicals plant. I ran the PostgreSQL databases behind 7 operational areas and built the SQL reports and 15+ Power BI reports that the managers of 4 of these departments and senior management used.
 - 🗄️ **6 years part-time as an IT specialist** before that, mostly database administration
 - 🎓 **M.Sc. International Information Systems** at FAU Erlangen-Nürnberg (in progress)
+- 🎓 **Master's degree, Business Administration (Strategic Management)**, Allameh Tabataba'i University, alongside my job; thesis on big data analytics capability (survey of 59 companies, SmartPLS)
 - 🎓 **B.Sc. Computer Engineering – Software**, Islamic Azad University, Central Tehran Branch
 - 🔍 Looking for a **working-student position in data analytics or BI** in Bavaria
 
@@ -108,6 +109,7 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 - 🏭 **5 Jahre Information Systems Specialist** in einem Werk für Düngemittel und Chemikalien: Ich habe die PostgreSQL-Datenbanken für 7 Betriebsbereiche betreut und die SQL-Berichte und über 15 Power-BI-Berichte erstellt, mit denen die Leiter von 4 dieser Abteilungen und die Geschäftsleitung gearbeitet haben.
 - 🗄️ **Davor 6 Jahre IT Specialist in Teilzeit**, vor allem Datenbankadministration
 - 🎓 **M.Sc. International Information Systems** an der FAU Erlangen-Nürnberg (laufend)
+- 🎓 **Masterabschluss Business Administration (Strategic Management)**, Allameh Tabataba'i University, berufsbegleitend; Masterarbeit zur Big-Data-Analytics-Fähigkeit (Befragung in 59 Unternehmen, SmartPLS)
 - 🔍 Gesucht: eine **Werkstudentenstelle in Data Analytics oder BI** in Bayern, ab sofort, bis zu 20 Stunden pro Woche
 
 | Projekt | Inhalt | Fallstudie |
