@@ -28,7 +28,7 @@
 - 🏭 **5 years as an information systems specialist** at a fertilizer and chemicals plant. I ran the PostgreSQL databases behind 7 operational areas and built the SQL reports and Power BI dashboards that the managers of 4 departments and senior management used.
 - 🗄️ **6 years part-time as an IT specialist** before that, mostly database administration
 - 🎓 **M.Sc. International Information Systems** at FAU Erlangen-Nürnberg (in progress)
-- 🎓 **B.Sc. Computer Engineering, Software**, Islamic Azad University, Central Tehran Branch
+- 🎓 **B.Sc. Computer Engineering – Software**, Islamic Azad University, Central Tehran Branch
 - 🔍 Looking for a **working-student position in data analytics or BI** in Bavaria
 
 ---
