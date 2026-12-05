@@ -3,7 +3,8 @@
 <p align="center">
   <b>Data analytics & business intelligence</b><br>
   SQL · Power BI · Python<br>
-  📍 Nürnberg, Bavaria, Germany
+  📍 Nürnberg, Bavaria, Germany<br>
+  <sub>English · <a href="#-auf-deutsch">Deutsch</a></sub>
 </p>
 
 <p align="center">
@@ -99,3 +100,20 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 ## 🌍 Languages
 
 🇬🇧 English **C1** &nbsp;·&nbsp; 🇩🇪 German **B1**
+
+---
+
+## 🇩🇪 Auf Deutsch
+
+- 🏭 **5 Jahre Information Systems Specialist** in einem Werk für Düngemittel und Chemikalien: Ich habe die PostgreSQL-Datenbanken für 7 Betriebsbereiche betreut und die SQL-Berichte und über 15 Power-BI-Berichte gebaut, mit denen die Leiter von 4 dieser Abteilungen und die Geschäftsleitung gearbeitet haben.
+- 🗄️ **Davor 6 Jahre IT Specialist in Teilzeit**, vor allem Datenbankadministration
+- 🎓 **M.Sc. International Information Systems (Wirtschaftsinformatik)** an der FAU Erlangen-Nürnberg (laufend)
+- 🔍 Gesucht: eine **Werkstudentenstelle in Data Analytics oder BI** in Bayern, ab sofort, bis zu 20 Stunden pro Woche
+
+| Projekt | Inhalt | Fallstudie |
+|---|---|---|
+| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | Management-Bericht für ein Werk: Plan gegen Ist, Stillstände, Energie (PostgreSQL, Power BI) | [Lesen](https://mhmmdhaghjoo.github.io/de/plant-operations/) |
+| 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | HR-Pipeline: Exporte bereinigen, Sternschema mit Datenprüfungen, Kündigungs- und Entgeltanalyse, Power BI | [Lesen](https://mhmmdhaghjoo.github.io/de/people-analytics/) |
+| 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | Jährliche Vertriebsanalyse auf öffentlichen Rechnungsdaten: KPIs, Preis-Mengen-Mix, Kundensegmente, Prognosetest (Python) | [Lesen](https://mhmmdhaghjoo.github.io/de/sales-analytics/) |
+
+Jedes Repository hat eine deutsche README (`README.de.md`). Portfolio auf Deutsch: [mhmmdhaghjoo.github.io/de](https://mhmmdhaghjoo.github.io/de/)
