@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohammad 👋</h1>
+<h1 align="center">Hi, I'm Mohammad Haghjoo 👋</h1>
 
 <p align="center">
   <b>Data analytics & business intelligence</b><br>
