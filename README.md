@@ -31,7 +31,7 @@
 - 🎓 **M.Sc. International Information Systems** at FAU Erlangen-Nürnberg (in progress)
 - 🎓 **Master's degree, Business Administration (Strategic Management)**, Allameh Tabataba'i University, alongside my job; thesis on big data analytics capability (survey of 59 companies, SmartPLS)
 - 🎓 **B.Sc. Computer Engineering – Software**, Islamic Azad University, Central Tehran Branch
-- 🔍 Looking for a **working-student position in data analytics or BI** in Bavaria
+- 🔍 Looking for a **data analytics or BI role** in Bavaria: full-time, or as a working student
 
 ---
 
@@ -110,7 +110,7 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 - 🗄️ **Davor 6 Jahre IT Specialist in Teilzeit**, vor allem Datenbankadministration
 - 🎓 **M.Sc. International Information Systems** an der FAU Erlangen-Nürnberg (laufend)
 - 🎓 **Masterabschluss Business Administration (Strategic Management)**, Allameh Tabataba'i University, berufsbegleitend; Masterarbeit zur Big-Data-Analytics-Fähigkeit (Befragung in 59 Unternehmen, SmartPLS)
-- 🔍 Gesucht: eine **Werkstudentenstelle in Data Analytics oder BI** in Bayern, ab sofort, bis zu 20 Stunden pro Woche
+- 🔍 Gesucht: eine **Stelle in Data Analytics oder BI** in Bayern, ab sofort, in Vollzeit oder als Werkstudent (bis zu 20 Stunden pro Woche)
 
 | Projekt | Inhalt | Fallstudie |
 |---|---|---|
