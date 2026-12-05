@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/DAX-0b1f3a?style=for-the-badge" alt="DAX">
   <img src="https://img.shields.io/badge/Power%20Query-0b1f3a?style=for-the-badge" alt="Power Query">
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-0b1f3a?style=for-the-badge" alt="Microsoft Fabric">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
 </p>
 
@@ -95,7 +96,7 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 | Area | Tools |
 |---|---|
 | 🗄️ **SQL** | reporting queries, star schemas, data-quality checks |
-| 📊 **BI & reporting** | Power BI, DAX, Excel with Power Query |
+| 📊 **BI & reporting** | Power BI, DAX, Microsoft Fabric, Excel with Power Query |
 | 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn, psycopg, SQLAlchemy, pytest |
 
 ## 🌍 Languages
