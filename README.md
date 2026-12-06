@@ -78,7 +78,7 @@ loaded to PostgreSQL and checked: headcount must equal last month plus hires min
 ### 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics)
 
 The yearly sales review of an online wholesaler, in Python on two years of public invoice data (UCI Online Retail II,
-about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge shows new products carried the year.
+about one million lines). Net sales grew 1.9 % while units fell 7 %, and a plan built on the best forecast was checked against actual sales by month and country.
 
 | | |
 |---|---|
@@ -87,7 +87,7 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 | 📈 **Forecast** | Three methods tested on a half-year they had not seen; the simplest one won |
 
 <a href="https://github.com/mhmmdhaghjoo/sales-analytics">
-  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/sales-analytics/main/reports/figures/revenue_bridge.png" alt="Net sales bridge from the sales analytics project" width="100%">
+  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/sales-analytics/main/reports/figures/plan_variance.png" alt="Plan against actual by month and the variance by country from the sales analytics project" width="100%">
 </a>
 
 ### ⚡ [Energy data pipeline in Microsoft Fabric](https://github.com/mhmmdhaghjoo/energy-pipeline-fabric)
