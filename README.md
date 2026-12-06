@@ -32,7 +32,7 @@
 - 🎓 **M.Sc. International Information Systems** at FAU Erlangen-Nürnberg (in progress)
 - 🎓 **Master's degree, Business Administration (Strategic Management)**, Allameh Tabataba'i University, alongside my job; thesis on big data analytics capability (survey of 59 companies, SmartPLS)
 - 🎓 **B.Sc. Computer Engineering – Software**, Islamic Azad University, Central Tehran Branch
-- 🔍 Looking for a **data analytics or BI role** in Bavaria, available immediately
+- 🔍 Looking for a **data analytics or BI role**, available immediately
 
 ---
 
@@ -43,6 +43,7 @@
 | 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | PostgreSQL · SQL · Power BI · DAX | [Read](https://mhmmdhaghjoo.github.io/plant-operations/) |
 | 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · PostgreSQL · Power BI | [Read](https://mhmmdhaghjoo.github.io/people-analytics/) |
 | 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | A yearly sales review on public invoice data: KPIs, price-volume-mix, ABC/XYZ, customer segments, forecast and plan vs actual | Python · pandas · seaborn · statsmodels | [Read](https://mhmmdhaghjoo.github.io/sales-analytics/) |
+| ⚡ [Energy data pipeline](https://github.com/mhmmdhaghjoo/energy-pipeline-fabric) | A pipeline that runs every morning: SMARD API → lakehouse → data checks → Direct Lake model → Power BI | Microsoft Fabric · PySpark · Power BI · DAX | [Read](https://mhmmdhaghjoo.github.io/energy-pipeline/) |
 
 ### 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard)
 
@@ -89,6 +90,21 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
   <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/sales-analytics/main/reports/figures/revenue_bridge.png" alt="Net sales bridge from the sales analytics project" width="100%">
 </a>
 
+### ⚡ [Energy data pipeline in Microsoft Fabric](https://github.com/mhmmdhaghjoo/energy-pipeline-fabric)
+
+German electricity data (Bundesnetzagentur | SMARD.de, CC BY 4.0) loaded every morning by a Fabric pipeline,
+checked, and reported in Power BI. Every Fabric item is created by code.
+
+| | |
+|---|---|
+| ⏱️ **Pipeline** | Daily schedule; ingest, Delta MERGE, star schema, data checks; each step runs only if the one before succeeded |
+| 🔍 **Checks** | Seven checks stop the run on a failure. The first run found a retired series and 954 hours of negative residual load |
+| 📊 **Report** | Direct Lake semantic model with DAX measures; a page for the energy mix and one for pipeline health |
+
+<a href="https://github.com/mhmmdhaghjoo/energy-pipeline-fabric">
+  <img src="https://raw.githubusercontent.com/mhmmdhaghjoo/energy-pipeline-fabric/main/docs/img/report_overview.png" alt="Power BI report of the energy data pipeline" width="100%">
+</a>
+
 ---
 
 ## 🧰 Toolbox
@@ -96,6 +112,7 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 | Area | Tools |
 |---|---|
 | 🗄️ **SQL** | reporting queries, star schemas, data-quality checks |
+| 🏗️ **Data pipelines** | Microsoft Fabric (lakehouse, pipelines, notebooks), PySpark, Delta Lake |
 | 📊 **BI & reporting** | Power BI, DAX, Microsoft Fabric, Excel with Power Query |
 | 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn, psycopg, SQLAlchemy, pytest |
 
@@ -111,12 +128,13 @@ about one million lines). Net sales grew 1.9 % while units fell 7 %: the bridge 
 - 🗄️ **Davor 6 Jahre IT Specialist in Teilzeit**, vor allem Datenbankadministration
 - 🎓 **M.Sc. International Information Systems** an der FAU Erlangen-Nürnberg (laufend)
 - 🎓 **Masterabschluss Business Administration (Strategic Management)**, Allameh Tabataba'i University, berufsbegleitend; Masterarbeit zur Big-Data-Analytics-Fähigkeit (Befragung in 59 Unternehmen, SmartPLS)
-- 🔍 Gesucht: eine **Stelle in Data Analytics oder BI** in Bayern, ab sofort
+- 🔍 Gesucht: eine **Stelle in Data Analytics oder BI**, ab sofort
 
 | Projekt | Inhalt | Fallstudie |
 |---|---|---|
 | 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | Management-Bericht für ein Werk: Plan gegen Ist, Stillstände, Energie (PostgreSQL, Power BI) | [Lesen](https://mhmmdhaghjoo.github.io/de/plant-operations/) |
 | 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | HR-Pipeline: Exporte bereinigen, Sternschema mit Datenprüfungen, Fluktuations- und Entgeltanalyse, Power BI | [Lesen](https://mhmmdhaghjoo.github.io/de/people-analytics/) |
 | 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | Jährliche Vertriebsanalyse auf öffentlichen Rechnungsdaten: KPIs, Preis-Mengen-Mix, Kundensegmente, Prognosetest (Python) | [Lesen](https://mhmmdhaghjoo.github.io/de/sales-analytics/) |
+| ⚡ [Energiedaten-Pipeline](https://github.com/mhmmdhaghjoo/energy-pipeline-fabric) | Tägliche Pipeline in Microsoft Fabric: SMARD-API, Lakehouse, Datenprüfungen, Direct-Lake-Modell, Power BI | [Lesen](https://mhmmdhaghjoo.github.io/de/energy-pipeline/) |
 
 Jedes Repository hat eine deutsche README (`README.de.md`). Portfolio auf Deutsch: [mhmmdhaghjoo.github.io/de](https://mhmmdhaghjoo.github.io/de/)
