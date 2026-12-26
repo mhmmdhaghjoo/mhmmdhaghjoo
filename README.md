@@ -42,8 +42,8 @@
 
 | Project | Shows | Tools | Case study |
 |---|---|---|---|
-| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | SQL · Power BI · DAX | [Read](https://mhmmdhaghjoo.github.io/plant-operations/) |
-| 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · SQL · Power BI | [Read](https://mhmmdhaghjoo.github.io/people-analytics/) |
+| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | A management report for a production plant: plan vs actual, downtime, energy | SQL Server (T-SQL) · Power BI · DAX | [Read](https://mhmmdhaghjoo.github.io/plant-operations/) |
+| 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | An HR pipeline end to end: messy exports → star schema with data checks → resignation-risk and pay-gap models → Power BI | Python · SQL Server (T-SQL) · Power BI | [Read](https://mhmmdhaghjoo.github.io/people-analytics/) |
 | 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | A yearly sales review on public invoice data: KPIs, price-volume-mix, ABC/XYZ, customer segments, forecast and plan vs actual | Python · pandas · seaborn · statsmodels | [Read](https://mhmmdhaghjoo.github.io/sales-analytics/) |
 | ⚡ [Energy data pipeline](https://github.com/mhmmdhaghjoo/energy-pipeline-fabric) | A pipeline that runs every morning: SMARD API → lakehouse → data checks → Direct Lake model → Power BI | Microsoft Fabric · PySpark · Power BI · DAX | [Read](https://mhmmdhaghjoo.github.io/energy-pipeline/) |
 
@@ -54,7 +54,7 @@ A management report for a fictional nitrogen-fertilizer plant, built on two year
 | | |
 |---|---|
 | 🎯 **Questions it answers** | Are we on plan? Which failures cost the most tonnes? Why is gas per tonne above the norm? |
-| 🗃️ **Data** | SQL star schema; messy source files cleaned in SQL (Persian digits, duplicates, Jalali dates) |
+| 🗃️ **Data** | SQL Server star schema; messy source files cleaned in T-SQL (Persian digits, duplicates, Jalali dates) |
 | 📊 **Report** | Power BI with 24 DAX measures, a Pareto of downtime causes, KPI tracking against plan |
 | 📅 **Hardest part** | Jalali and Gregorian calendars in one model |
 
@@ -65,7 +65,7 @@ A management report for a fictional nitrogen-fertilizer plant, built on two year
 ### 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics)
 
 A fictional manufacturer with about 800 employees. 24 monthly HR exports in two formats are cleaned in Python,
-loaded to a SQL database and checked: headcount must equal last month plus hires minus leavers, every month.
+loaded to a SQL Server database and checked: headcount must equal last month plus hires minus leavers, every month.
 
 | | |
 |---|---|
@@ -113,10 +113,10 @@ checked, and reported in Power BI. Every Fabric item is created by code.
 
 | Area | Tools |
 |---|---|
-| 🗄️ **SQL** | reporting queries, star schemas, data-quality checks |
+| 🗄️ **SQL (T-SQL)** | reporting queries, star schemas, data-quality checks |
 | 🏗️ **Data pipelines** | Microsoft Fabric (lakehouse, pipelines, notebooks), PySpark, Delta Lake |
 | 📊 **BI & reporting** | Power BI, DAX, Microsoft Fabric, Excel with Power Query |
-| 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn, psycopg, SQLAlchemy, pytest |
+| 🐍 **Python** | pandas, matplotlib, seaborn, statsmodels, scikit-learn, pymssql, SQLAlchemy, pytest |
 | 🔧 **Version control & DevOps** | Git, GitHub, Azure DevOps |
 
 ## 🌍 Languages
@@ -135,7 +135,7 @@ checked, and reported in Power BI. Every Fabric item is created by code.
 
 | Projekt | Inhalt | Fallstudie |
 |---|---|---|
-| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | Management-Bericht für ein Werk: Plan gegen Ist, Stillstände, Energie (SQL, Power BI) | [Lesen](https://mhmmdhaghjoo.github.io/de/plant-operations/) |
+| 🏭 [Plant operations dashboard](https://github.com/mhmmdhaghjoo/plant-operations-dashboard) | Management-Bericht für ein Werk: Plan gegen Ist, Stillstände, Energie (SQL Server, Power BI) | [Lesen](https://mhmmdhaghjoo.github.io/de/plant-operations/) |
 | 👥 [People analytics](https://github.com/mhmmdhaghjoo/people-analytics) | HR-Pipeline: Exporte bereinigen, Sternschema mit Datenprüfungen, Fluktuations- und Entgeltanalyse, Power BI | [Lesen](https://mhmmdhaghjoo.github.io/de/people-analytics/) |
 | 🛒 [Sales analytics](https://github.com/mhmmdhaghjoo/sales-analytics) | Jährliche Vertriebsanalyse auf öffentlichen Rechnungsdaten: KPIs, Preis-Mengen-Mix, Kundensegmente, Prognosetest (Python) | [Lesen](https://mhmmdhaghjoo.github.io/de/sales-analytics/) |
 | ⚡ [Energiedaten-Pipeline](https://github.com/mhmmdhaghjoo/energy-pipeline-fabric) | Tägliche Pipeline in Microsoft Fabric: SMARD-API, Lakehouse, Datenprüfungen, Direct-Lake-Modell, Power BI | [Lesen](https://mhmmdhaghjoo.github.io/de/energy-pipeline/) |
